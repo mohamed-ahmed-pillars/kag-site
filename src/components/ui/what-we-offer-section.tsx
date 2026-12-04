@@ -362,7 +362,7 @@ function OurBrandsCard({
     <>
       <div
         className="relative mb-4 h-72 w-full overflow-hidden rounded-lg bg-cover bg-center"
-        style={{ backgroundImage: "url('/ourbrandsbackground.png')" }}
+        style={{ backgroundImage: "url('/ourbrandsbackground.webp')" }}
       >
         <div className="absolute inset-0 bg-white/50" />
         <div className="relative z-10 flex h-full items-center justify-center p-6">

@@ -7,6 +7,7 @@ import type { Variants } from "framer-motion";
 import { Award, Sparkles, TrendingUp, Zap } from "lucide-react";
 import { FlowButton } from "@/components/ui/flow-button";
 import CertificationsMarquee from "@/components/ui/certifications-marquee";
+import { LazyVideo } from "@/components/ui/lazy-video";
 
 const pillars = [
   { key: "manufacturing", icon: "/pattern/manufacturing-lime.png", side: "left" },
@@ -202,13 +203,9 @@ export default function WhoWeAreSection() {
                 transition={{ duration: 0.8, delay: 0.3 }}
                 whileHover={{ scale: 1.03, transition: { duration: 0.3 } }}
               >
-                <video
+                <LazyVideo
                   src="/herovid.mp4"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
+                  poster="/posters/herovid.webp"
                   aria-hidden="true"
                   className="block aspect-[9/16] w-full object-cover"
                 />

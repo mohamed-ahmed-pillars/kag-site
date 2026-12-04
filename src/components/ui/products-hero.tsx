@@ -10,13 +10,14 @@ import {
 import { ChevronDown } from "lucide-react";
 import { FlowButton } from "@/components/ui/flow-button";
 
+// Each name maps to /<name>.mp4 and its poster /posters/<name>.webp
 const heroVideos = [
-  "/sauce.mp4",
-  "/favebeans.mp4",
-  "/favebeanstehina.mp4",
-  "/chilifavebeans.mp4",
-  "/mangojar.mp4",
-  "/applejam.mp4",
+  "sauce",
+  "favebeans",
+  "favebeanstehina",
+  "chilifavebeans",
+  "mangojar",
+  "applejam",
 ] as const;
 
 interface ProductsHeroProps {
@@ -67,7 +68,8 @@ export default function ProductsHero({
     >
       <motion.video
         key={videoIdx}
-        src={heroVideos[videoIdx]}
+        src={`/${heroVideos[videoIdx]}.mp4`}
+        poster={`/posters/${heroVideos[videoIdx]}.webp`}
         autoPlay
         muted
         playsInline

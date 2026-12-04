@@ -96,7 +96,8 @@ export function FeaturedProductCard({
           muted
           loop
           playsInline
-          preload="metadata"
+          // Download only when the card starts playing (hover / scrolled into view)
+          preload="none"
           aria-hidden="true"
           className={cn(
             "absolute inset-0 h-full w-full object-cover transition-opacity duration-500",

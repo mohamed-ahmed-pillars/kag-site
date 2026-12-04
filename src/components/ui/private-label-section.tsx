@@ -24,15 +24,16 @@ import {
   TabsContent,
 } from "@/components/ui/tabs";
 import { FlowButton } from "@/components/ui/flow-button";
+import { LazyVideo } from "@/components/ui/lazy-video";
 
 type Step = { id: string; title: string; text: string };
 
 type TabMedia =
   | { value: string; type: "image"; src: string }
-  | { value: string; type: "video"; src: string };
+  | { value: string; type: "video"; src: string; poster: string };
 
 const TABS: TabMedia[] = [
-  { value: "production", type: "video", src: "/privatelable.mp4" },
+  { value: "production", type: "video", src: "/privatelable.mp4", poster: "/posters/privatelable.webp" },
   { value: "packaging", type: "image", src: "/privatelable.png" },
   { value: "export", type: "image", src: "/exportstrip.jpg" },
 ];
@@ -206,13 +207,9 @@ export default function PrivateLabelSection() {
                       className="absolute inset-0 m-0 h-full w-full"
                     >
                       {tab.type === "video" ? (
-                        <video
+                        <LazyVideo
                           src={tab.src}
-                          autoPlay
-                          muted
-                          loop
-                          playsInline
-                          preload="metadata"
+                          poster={tab.poster}
                           aria-hidden="true"
                           className="h-full w-full object-cover"
                         />

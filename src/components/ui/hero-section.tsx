@@ -51,6 +51,7 @@ export default function HeroSection() {
     >
       <motion.video
         src="/herovid.mp4"
+        poster="/posters/herovid.webp"
         autoPlay
         muted
         loop

@@ -24,15 +24,16 @@ import {
   TabsContent,
 } from "@/components/ui/tabs";
 import { FlowButton } from "@/components/ui/flow-button";
+import { LazyVideo } from "@/components/ui/lazy-video";
 
 type Step = { id: string; title: string; text: string };
 
 type TabMedia =
   | { value: string; type: "image"; src: string }
-  | { value: string; type: "video"; src: string };
+  | { value: string; type: "video"; src: string; poster: string };
 
 const TABS: TabMedia[] = [
-  { value: "rnd",     type: "video", src: "/randd.mp4" },
+  { value: "rnd",     type: "video", src: "/randd.mp4", poster: "/posters/randd.webp" },
   { value: "tasting", type: "image", src: "/recipe.png" },
 ];
 
@@ -135,13 +136,9 @@ export default function CustomProductSection() {
                       className="absolute inset-0 m-0 h-full w-full"
                     >
                       {tab.type === "video" ? (
-                        <video
+                        <LazyVideo
                           src={tab.src}
-                          autoPlay
-                          muted
-                          loop
-                          playsInline
-                          preload="metadata"
+                          poster={tab.poster}
                           aria-hidden="true"
                           className="h-full w-full object-cover"
                         />

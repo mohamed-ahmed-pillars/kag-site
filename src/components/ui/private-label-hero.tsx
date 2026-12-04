@@ -57,6 +57,7 @@ export default function PrivateLabelHero({
     >
       <motion.video
         src="/privatelable.mp4"
+        poster="/posters/privatelable.webp"
         autoPlay
         muted
         loop
