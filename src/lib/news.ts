@@ -7,6 +7,8 @@ export type NewsPost = {
   slug: string;
   title: string;
   date: string;
+  /** Optional "HH:MM" (quoted in frontmatter) to order articles published on the same date. */
+  time?: string;
   excerpt: string;
   label: string;
   image: string;
@@ -36,6 +38,7 @@ export async function listNewsPosts(locale: Locale): Promise<NewsPost[]> {
       slug: name.replace(/\.mdx$/, ''),
       title: String(data.title ?? ''),
       date: typeof data.date === 'string' ? data.date : '',
+      time: typeof data.time === 'string' && /^\d{1,2}:\d{2}$/.test(data.time) ? data.time.padStart(5, '0') : undefined,
       excerpt: String(data.excerpt ?? ''),
       label: String(data.label ?? ''),
       image: String(data.image ?? ''),
@@ -43,5 +46,7 @@ export async function listNewsPosts(locale: Locale): Promise<NewsPost[]> {
       announce: data.announce !== false,
     });
   }
-  return posts.sort((a, b) => b.date.localeCompare(a.date));
+  // Newest first: by date, then time; slug as a final tie-break so the order never depends on the file system
+  const key = (p: NewsPost) => `${p.date}T${p.time ?? '00:00'}`;
+  return posts.sort((a, b) => key(b).localeCompare(key(a)) || a.slug.localeCompare(b.slug));
 }
