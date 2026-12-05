@@ -135,7 +135,8 @@ export function Footer() {
               </ul>
             </div>
 
-            <div>
+            {/* full width on phones so addresses and phone numbers don't break up */}
+            <div className="col-span-2">
               <h4 className="mb-4 text-xs font-bold uppercase tracking-widest text-foreground/50">
                 {t('contactUs')}
               </h4>
@@ -155,13 +156,13 @@ export function Footer() {
                       href="tel:+201080838555"
                       className="text-foreground/70 transition-colors duration-200 hover:text-foreground"
                     >
-                      {t('phoneServiceLabel')}: <span dir="ltr">+20 108 083 8555</span>
+                      {t('phoneServiceLabel')}: <span dir="ltr" className="whitespace-nowrap">+20 108 083 8555</span>
                     </a>
                     <a
                       href="tel:+201080843334"
                       className="text-foreground/70 transition-colors duration-200 hover:text-foreground"
                     >
-                      {t('phoneSuggestionsLabel')}: <span dir="ltr">+20 108 084 3334</span>
+                      {t('phoneSuggestionsLabel')}: <span dir="ltr" className="whitespace-nowrap">+20 108 084 3334</span>
                     </a>
                   </div>
                 </li>
