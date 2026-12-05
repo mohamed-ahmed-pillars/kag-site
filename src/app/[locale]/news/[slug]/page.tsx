@@ -34,18 +34,21 @@ const POST_LOADERS: Record<string, () => Promise<{ default: ComponentType }>> = 
   'en/kag-joins-egyptian-trade-mission-morocco': () => import('@/content/news/en/kag-joins-egyptian-trade-mission-morocco.mdx'),
   'en/yamkers-fava-beans-launch': () => import('@/content/news/en/yamkers-fava-beans-launch.mdx'),
   'en/yamkers-jams-350g-750g-jars': () => import('@/content/news/en/yamkers-jams-350g-750g-jars.mdx'),
+  'en/kag-at-food-africa-2026': () => import('@/content/news/en/kag-at-food-africa-2026.mdx'),
   'ar/iso-22000-recertification': () => import('@/content/news/ar/iso-22000-recertification.mdx'),
   'ar/kag-expands-brand-portfolio': () => import('@/content/news/ar/kag-expands-brand-portfolio.mdx'),
   'ar/kag-expands-to-berlin-istanbul': () => import('@/content/news/ar/kag-expands-to-berlin-istanbul.mdx'),
   'ar/kag-joins-egyptian-trade-mission-morocco': () => import('@/content/news/ar/kag-joins-egyptian-trade-mission-morocco.mdx'),
   'ar/yamkers-fava-beans-launch': () => import('@/content/news/ar/yamkers-fava-beans-launch.mdx'),
   'ar/yamkers-jams-350g-750g-jars': () => import('@/content/news/ar/yamkers-jams-350g-750g-jars.mdx'),
+  'ar/kag-at-food-africa-2026': () => import('@/content/news/ar/kag-at-food-africa-2026.mdx'),
   'fr/iso-22000-recertification': () => import('@/content/news/fr/iso-22000-recertification.mdx'),
   'fr/kag-expands-brand-portfolio': () => import('@/content/news/fr/kag-expands-brand-portfolio.mdx'),
   'fr/kag-expands-to-berlin-istanbul': () => import('@/content/news/fr/kag-expands-to-berlin-istanbul.mdx'),
   'fr/kag-joins-egyptian-trade-mission-morocco': () => import('@/content/news/fr/kag-joins-egyptian-trade-mission-morocco.mdx'),
   'fr/yamkers-fava-beans-launch': () => import('@/content/news/fr/yamkers-fava-beans-launch.mdx'),
   'fr/yamkers-jams-350g-750g-jars': () => import('@/content/news/fr/yamkers-jams-350g-750g-jars.mdx'),
+  'fr/kag-at-food-africa-2026': () => import('@/content/news/fr/kag-at-food-africa-2026.mdx'),
 };
 
 async function loadPost(locale: Locale, slug: string): Promise<ComponentType | null> {
