@@ -108,68 +108,6 @@ export const products: Product[] = [
     packaging: { type: "doypack", unitsPerCarton: 24, shipping: "carton" },
   },
 
-  // ── Jams - 360 g glass jars ──────────────────────────────────────
-  {
-    id: 35, slug: "fig-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Fig Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 36, slug: "strawberry-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Strawberry Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 37, slug: "guava-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Guava Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 38, slug: "apricot-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Apricot Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 39, slug: "apple-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Apple Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 40, slug: "peach-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Peach Jam 3d copy.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 41, slug: "mango-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Mango Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 42, slug: "orange-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Orange Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 43, slug: "mixed-fruit-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Mixed Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-  {
-    id: 50, slug: "carrot-jam-360g-jar", brand: "yamkers", category: "jams",
-    image: "/Products/Carrot Jam 3d.png",
-    specs: { netWeight: "360 g", netWeightAr: "360 جرام" },
-    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
-  },
-
   // ── Jams - 350 g glass jars ──────────────────────────────────────
   {
     id: 53, slug: "fig-jam-350g-jar", brand: "yamkers", category: "jams",
@@ -229,6 +167,68 @@ export const products: Product[] = [
     id: 62, slug: "carrot-jam-350g-jar", brand: "yamkers", category: "jams",
     image: "/Products/carrot-jam-350g.png",
     specs: { netWeight: "350 g", netWeightAr: "350 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+
+  // ── Jams - 420 g glass jars ──────────────────────────────────────
+  {
+    id: 35, slug: "fig-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Fig Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 36, slug: "strawberry-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Strawberry Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 37, slug: "guava-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Guava Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 38, slug: "apricot-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Apricot Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 39, slug: "apple-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Apple Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 40, slug: "peach-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Peach Jam 3d copy.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 41, slug: "mango-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Mango Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 42, slug: "orange-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Orange Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 43, slug: "mixed-fruit-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Mixed Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
+    packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 50, slug: "carrot-jam-420g-jar", brand: "yamkers", category: "jams",
+    image: "/Products/Carrot Jam 3d.png",
+    specs: { netWeight: "420 g", netWeightAr: "420 جرام" },
     packaging: { type: "glass_jar", unitsPerCarton: 12, shipping: "shrink_wrap" },
   },
 
