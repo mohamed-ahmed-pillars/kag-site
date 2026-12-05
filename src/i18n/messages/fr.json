@@ -53,6 +53,14 @@
     "rights": "Tous droits réservés.",
     "scrollTop": "Retour en haut"
   },
+  "announcement": {
+    "heading": "Nouveautés",
+    "close": "Fermer les annonces",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "goTo": "Aller à l’annonce {n}",
+    "read": "Lire la suite"
+  },
   "whoWeAre": {
     "eyebrow": "NOTRE HISTOIRE",
     "heading": "Qui Sommes-Nous",
@@ -96,11 +104,11 @@
     "pillars": {
       "ourBrands": {
         "title": "Nos Marques",
-        "description": "Les marques familiales de KAG - Yamkers, Tasbeka et Weekday - couvrant les sauces tomate, les confitures, les jus et les légumineuses en tous genres pour les tables égyptiennes du quotidien.",
+        "description": "Les marques familiales de KAG - Yamkers, Tasbika et Weekday - couvrant les sauces tomate, les confitures, les jus et les légumineuses en tous genres pour les tables égyptiennes du quotidien.",
         "summary": "Trois marques égyptiennes appréciées, une source de confiance pour les essentiels du quotidien.",
         "items": [
           "Yamkers - sauces, confitures, jus & légumineuses en tous genres",
-          "Tasbeka - essentiels du garde-manger pour le quotidien",
+          "Tasbika - essentiels du garde-manger pour le quotidien",
           "Weekday - classiques du quotidien pour les ménages modernes",
           "Élaborés selon les normes internationales de sécurité alimentaire",
           "Distribués à travers l'Égypte et exportés régionalement"
@@ -581,7 +589,7 @@
       "drained": "Égoutté",
       "brand": {
         "yamkers": "Yamkers",
-        "tasbeka": "Tasbeka",
+        "tasbika": "Tasbika",
         "weekday": "Weekday"
       },
       "packaging": {
@@ -756,7 +764,7 @@
       "intro": "Choisissez le parcours adapté à votre projet. Nous répondons sous un jour ouvré.",
       "brands": {
         "heading": "Commander nos marques",
-        "description": "Achetez Yamkers, Tasbeka et Weekday en gros - sauces tomate, confitures, jus et légumineuses en tous genres prêtes à expédier.",
+        "description": "Achetez Yamkers, Tasbika et Weekday en gros - sauces tomate, confitures, jus et légumineuses en tous genres prêtes à expédier.",
         "cta": "Commander nos marques"
       },
       "privateLabel": {

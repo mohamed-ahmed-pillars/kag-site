@@ -5,6 +5,9 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { routing, type Locale } from '@/i18n/routing';
 import { Header } from '@/components/ui/header';
 import { Footer } from '@/components/ui/footer';
+import { NewsAnnouncements } from '@/components/ui/news-announcements';
+import { listNewsPosts } from '@/lib/news';
+import { announcementWindow, type Announcement } from '@/lib/announcements';
 import { fontVariables } from '../fonts';
 import '../globals.css';
 
@@ -48,6 +51,11 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
   const dir = locale === 'ar' ? 'rtl' : 'ltr';
+  // Articles whose one-month window has not ended yet; the browser filters by today's date
+  const buildTime = new Date();
+  const announcements: Announcement[] = (await listNewsPosts(locale as Locale))
+    .filter((p) => p.announce && (announcementWindow(p.date)?.end ?? buildTime) > buildTime)
+    .map(({ slug, title, excerpt, label, image, date }) => ({ slug, title, excerpt, label, image, date }));
   return (
     <html lang={locale} dir={dir} className={`${fontVariables} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
@@ -55,6 +63,7 @@ export default async function LocaleLayout({
           <Header />
           {children}
           <Footer />
+          <NewsAnnouncements posts={announcements} />
         </NextIntlClientProvider>
       </body>
     </html>

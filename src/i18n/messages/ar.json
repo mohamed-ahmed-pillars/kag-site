@@ -53,6 +53,14 @@
     "rights": "جميع الحقوق محفوظة.",
     "scrollTop": "العودة إلى الأعلى"
   },
+  "announcement": {
+    "heading": "جديدنا",
+    "close": "إغلاق الإعلانات",
+    "prev": "السابق",
+    "next": "التالي",
+    "goTo": "الانتقال إلى الإعلان {n}",
+    "read": "اقرأ المزيد"
+  },
   "whoWeAre": {
     "eyebrow": "قصتنا",
     "heading": "من نحن",
@@ -581,7 +589,7 @@
       "drained": "الوزن المصفى",
       "brand": {
         "yamkers": "يامكرز",
-        "tasbeka": "تسبيكة",
+        "tasbika": "تسبيكة",
         "weekday": "ويك داي"
       },
       "packaging": {

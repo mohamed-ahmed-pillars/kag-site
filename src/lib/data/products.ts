@@ -7,7 +7,7 @@ export type ProductCategory =
   | "jams"
   | "juices";
 
-export type ProductBrand = "yamkers" | "tasbeka" | "weekday";
+export type ProductBrand = "yamkers" | "tasbika" | "weekday";
 
 export type PackagingType =
   | "tin"

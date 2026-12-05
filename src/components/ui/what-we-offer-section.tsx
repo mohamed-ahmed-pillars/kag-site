@@ -266,7 +266,7 @@ export default function WhatWeOfferSection() {
 
 const BRAND_LOGOS = [
   { src: "/yamkers_logo.png", alt: "Yamkers" },
-  { src: "/tasbeka_logo.png", alt: "Tasbeka" },
+  { src: "/tasbika_logo.png", alt: "Tasbika" },
   { src: "/weekday_logo.png", alt: "Weekday" },
 ];
 

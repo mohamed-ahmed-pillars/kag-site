@@ -11,6 +11,8 @@ export type NewsPost = {
   label: string;
   image: string;
   author?: string;
+  /** Show in the floating "What's new" card for a month after `date`. Set `announce: false` in frontmatter to opt out. */
+  announce: boolean;
 };
 
 export async function listNewsPosts(locale: Locale): Promise<NewsPost[]> {
@@ -38,6 +40,7 @@ export async function listNewsPosts(locale: Locale): Promise<NewsPost[]> {
       label: String(data.label ?? ''),
       image: String(data.image ?? ''),
       author: data.author ? String(data.author) : undefined,
+      announce: data.announce !== false,
     });
   }
   return posts.sort((a, b) => b.date.localeCompare(a.date));

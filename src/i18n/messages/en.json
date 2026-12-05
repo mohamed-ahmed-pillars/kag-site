@@ -53,6 +53,14 @@
     "rights": "All rights reserved.",
     "scrollTop": "Scroll to top"
   },
+  "announcement": {
+    "heading": "What’s new",
+    "close": "Close announcements",
+    "prev": "Previous",
+    "next": "Next",
+    "goTo": "Go to announcement {n}",
+    "read": "Read more"
+  },
   "whoWeAre": {
     "eyebrow": "OUR STORY",
     "heading": "Who We Are",
@@ -96,11 +104,11 @@
     "pillars": {
       "ourBrands": {
         "title": "Our Brands",
-        "description": "KAG's own household brands - Yamkers, Tasbeka, and Weekday - covering tomato sauces, jams, juices, and legumes of all kinds for everyday Egyptian tables.",
+        "description": "KAG's own household brands - Yamkers, Tasbika, and Weekday - covering tomato sauces, jams, juices, and legumes of all kinds for everyday Egyptian tables.",
         "summary": "Three beloved Egyptian brands, one trusted source for everyday pantry staples.",
         "items": [
           "Yamkers - sauces, jams, juices & legumes of all kinds",
-          "Tasbeka - pantry essentials for everyday tables",
+          "Tasbika - pantry essentials for everyday tables",
           "Weekday - everyday classics for modern households",
           "Crafted to international food-safety standards",
           "Distributed across Egypt and exported regionally"
@@ -581,7 +589,7 @@
       "drained": "Drained",
       "brand": {
         "yamkers": "Yamkers",
-        "tasbeka": "Tasbeka",
+        "tasbika": "Tasbika",
         "weekday": "Weekday"
       },
       "packaging": {
@@ -756,7 +764,7 @@
       "intro": "Choose the path that fits your project. We answer within one business day.",
       "brands": {
         "heading": "Order our brands",
-        "description": "Buy Yamkers, Tasbeka, and Weekday SKUs in bulk - tomato sauces, jams, juices, and legumes of all kinds ready to ship.",
+        "description": "Buy Yamkers, Tasbika, and Weekday SKUs in bulk - tomato sauces, jams, juices, and legumes of all kinds ready to ship.",
         "cta": "Order brands"
       },
       "privateLabel": {

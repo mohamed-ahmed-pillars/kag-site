@@ -21,7 +21,7 @@ const TAB_KEYS: TabKey[] = [
   "juices",
 ];
 
-const BRAND_KEYS: ProductBrand[] = ["yamkers", "tasbeka", "weekday"];
+const BRAND_KEYS: ProductBrand[] = ["yamkers", "tasbika", "weekday"];
 
 const PACKAGING_KEYS: PackagingType[] = [
   "tin",
