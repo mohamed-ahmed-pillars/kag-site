@@ -233,16 +233,6 @@ export function Footer() {
           <span>{currentYear}</span>
           <span className="font-bold text-primary">KAG.</span>
           <span>{t('rights')}</span>
-          <span className="mx-1">·</span>
-          <span>{t('madeBy')}</span>
-          <a
-            href="https://technologypillars.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-bold text-foreground transition-colors duration-200 hover:text-primary"
-          >
-            Technology Pillars
-          </a>
         </div>
       </div>
     </footer>
