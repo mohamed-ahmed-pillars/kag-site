@@ -33,15 +33,18 @@ export function NewsAnnouncements({ posts }: { posts: Announcement[] }) {
   // Kept while navigating inside the site (the layout stays mounted); a page refresh resets it
   const [closed, setClosed] = React.useState(false);
 
+  // Keep form pages (quote requests, contact) free of the floating card: it could cover their buttons
+  const onFormPage = pathname.startsWith("/rfq") || pathname.startsWith("/contact");
+
   const items = React.useMemo(() => {
-    if (!isClient || closed) return [];
+    if (!isClient || closed || onFormPage) return [];
     const now = new Date();
     return posts.filter(
       (p) =>
         isAnnouncementActive(p.date, now) &&
         pathname !== `/news/${p.slug}`, // no need to announce the article being read
     );
-  }, [isClient, closed, posts, pathname]);
+  }, [isClient, closed, onFormPage, posts, pathname]);
 
   const [ready, setReady] = React.useState(false);
   const [index, setIndex] = React.useState(0);

@@ -36,12 +36,13 @@ export function ReviewStep({ flow }: { flow: 'brands' | 'privateLabel' }) {
   const tMethods = useTranslations('rfq.shipping.methods');
   const tLabels = useTranslations('rfq.review.labels');
   const tItems = useTranslations('products.items');
+  const tBrand = useTranslations('products.card.brand');
   const { getValues } = useFormContext<BrandsRfqInput | PrivateLabelRfqInput>();
   const v = getValues();
 
   const productName = (id: string) => {
     const p = catalog.find((x) => String(x.id) === id);
-    return p ? tItems(`${p.slug}.name`) : `#${id}`;
+    return p ? `${tBrand(p.brand)} · ${tItems(`${p.slug}.name`)}` : `#${id}`;
   };
 
   return (

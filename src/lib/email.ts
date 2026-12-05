@@ -52,8 +52,9 @@ async function productNameById(id: string): Promise<string> {
   const numeric = Number(id);
   const found = products.find((p) => p.id === numeric);
   if (!found) return `Unknown product (id ${id})`;
-  const t = await getTranslations({ locale: 'en', namespace: 'products.items' });
-  return t(`${found.slug}.name`);
+  const t = await getTranslations({ locale: 'en', namespace: 'products' });
+  // brand first: Yamkers and Tasbika have products with the same name
+  return `${t(`card.brand.${found.brand}`)} · ${t(`items.${found.slug}.name`)}`;
 }
 
 function renderContactBlock(data: { companyName: string; contactName: string; email: string; phone: string; country: string; address?: string }): string {

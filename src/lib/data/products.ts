@@ -108,6 +108,38 @@ export const products: Product[] = [
     packaging: { type: "doypack", unitsPerCarton: 24, shipping: "carton" },
   },
 
+  // ── Tasbika - tomato paste & sauce ───────────────────────────────
+  {
+    id: 73, slug: "tasbika-tomato-sauce-3kg-tin", brand: "tasbika", category: "tomato_sauce",
+    image: "/Products/tasbika-tomato-sauce-3kg-tin.webp",
+    specs: { netWeight: "3 kg", netWeightAr: "3 كجم", concentration: "18–20 %" },
+    packaging: { type: "tin", unitsPerCarton: 4, shipping: "carton" },
+  },
+  {
+    id: 74, slug: "tasbika-tomato-paste-400g-tin", brand: "tasbika", category: "tomato_paste",
+    image: "/Products/tasbika-tomato-paste-400g-tin.webp",
+    specs: { netWeight: "400 g", netWeightAr: "400 جرام", concentration: "24–26 %" },
+    packaging: { type: "tin", unitsPerCarton: 12, shipping: "shrink_wrap" },
+  },
+  {
+    id: 75, slug: "tasbika-tomato-sauce-300g-doypack", brand: "tasbika", category: "tomato_sauce",
+    image: "/Products/tasbika-tomato-sauce-doypack.webp",
+    specs: { netWeight: "300 g", netWeightAr: "300 جرام", concentration: "15–17 %" },
+    packaging: { type: "doypack", unitsPerCarton: 24, shipping: "carton" },
+  },
+  {
+    id: 76, slug: "tasbika-tomato-sauce-250g-doypack", brand: "tasbika", category: "tomato_sauce",
+    image: "/Products/tasbika-tomato-sauce-doypack.webp",
+    specs: { netWeight: "250 g", netWeightAr: "250 جرام", concentration: "18–20 %" },
+    packaging: { type: "doypack", unitsPerCarton: 24, shipping: "carton" },
+  },
+  {
+    id: 77, slug: "tasbika-tomato-sauce-35g-sachet", brand: "tasbika", category: "tomato_sauce",
+    image: "/Products/tasbika-tomato-sauce-35g-sachet.webp",
+    specs: { netWeight: "35 g", netWeightAr: "35 جرام", concentration: "18–20 %" },
+    packaging: { type: "sachet", unitsPerCarton: 96, shipping: "carton" },
+  },
+
   // ── Jams - 350 g glass jars ──────────────────────────────────────
   {
     id: 53, slug: "fig-jam-350g-jar", brand: "yamkers", category: "jams",

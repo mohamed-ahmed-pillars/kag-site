@@ -12,12 +12,14 @@ import { stepVariant } from './motion';
 export function BrandsStep() {
   const t = useTranslations('rfq.brands');
   const tItems = useTranslations('products.items');
+  const tBrand = useTranslations('products.card.brand');
   const { control, register, formState: { errors } } = useFormContext<BrandsRfqInput>();
   const { fields, append, remove } = useFieldArray({ control, name: 'products' });
+  // brand first: Yamkers and Tasbika have products with the same name
   const productLabel = (id: number) => {
     const p = catalog.find((x) => x.id === id);
     if (!p) return String(id);
-    return tItems(`${p.slug}.name`);
+    return `${tBrand(p.brand)} · ${tItems(`${p.slug}.name`)}`;
   };
 
   return (
